@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EVRARD LIVE</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px 35px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.gold {
+    color: #d4af37;
+}
+
+.hero p {
+    color: #aaa;
+    line-height: 1.7;
+}
+
+.live {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.screen {
+    background: #181818;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.screen h2 {
+    color: #d4af37;
+    margin-bottom: 12px;
+}
+
+.screen p {
+    color: #aaa;
+}
+
+.status {
+    color: #ff4545;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+button {
+    background: #d4af37;
+    color: black;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 22px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+.card {
+    background: #171717;
+    padding: 25px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+footer {
+    border-top: 1px solid #333;
+    text-align: center;
+    padding: 25px;
+    color: #888;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EVRARD LIVE</div>
+    <nav>
+        <a href="#home">Accueil</a>
+        <a href="#live">LIVE</a>
+        <a href="#about">À propos</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>YOUR WORLD. <span class="gold">YOUR LIVE.</span></h1>
+    <p>
+        Welcome to EVRARD LIVE.<br>
+        Experience live streaming without limits.
+    </p>
+</section>
+
+<section class="live" id="live">
+    <div class="screen">
+        <div>
+            <div class="status">● OFFLINE</div>
+            <h2>EVRARD LIVE STREAM</h2>
+            <p>Le prochain direct apparaîtra ici.</p>
+            <button disabled>LIVE À VENIR</button>
+        </div>
+    </div>
+</section>
+
+<section class="features" id="about">
+
+    <div class="card">
+        <h3>LIVE STREAM</h3>
+        <p>Regardez les diffusions en direct.</p>
+    </div>
+
+    <div class="card">
+        <h3>COMMENTS</h3>
+        <p>Partagez vos idées avec les autres spectateurs.</p>
+    </div>
+
+    <div class="card">
+        <h3>INTERACTION</h3>
+        <p>Participez et interagissez pendant les directs.</p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 EVRARD LIVE. All Rights Reserved.
+</footer>
+
+</body>
+  </html>

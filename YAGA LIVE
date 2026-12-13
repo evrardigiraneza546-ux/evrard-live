@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YAGA LIVE</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080b14;
+  color: white;
+}
+
+header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111827;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #00e5ff;
+}
+
+button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.start {
+  background: #ff1744;
+  color: white;
+}
+
+main {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+h1 {
+  font-size: 38px;
+}
+
+h1 span {
+  color: #00e5ff;
+}
+
+.description {
+  color: #aab2c5;
+  line-height: 1.7;
+}
+
+.live-box {
+  background: #151c2c;
+  border-radius: 15px;
+  padding: 35px 15px;
+  margin: 35px auto;
+  max-width: 500px;
+}
+
+.live-circle {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8992a5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">YAGA LIVE</div>
+  <button class="start">GO LIVE</button>
+</header>
+
+<main>
+
+  <h1>WELCOME TO <span>YAGA LIVE</span></h1>
+
+  <p class="description">
+    Your world. Your audience. Your LIVE.<br>
+    Connect, share and experience moments together.
+  </p>
+
+  <div class="live-box">
+    <div class="live-circle">🔴</div>
+    <h2>LIVE STREAMING</h2>
+    <p class="description">
+      Discover live broadcasts and connect with people.
+    </p>
+    <button class="start">START STREAMING</button>
+  </div>
+
+</main>
+
+<footer>
+  © 2026 YAGA LIVE. All rights reserved.
+</footer>
+
+</body>
+</html>
